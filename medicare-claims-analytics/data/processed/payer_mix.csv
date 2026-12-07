@@ -1,0 +1,4 @@
+claim_type,medicare_paid,other_payer_paid,beneficiary_paid,pct_medicare,pct_other_payer,pct_beneficiary
+Inpatient,637982480.0,26565700.0,74322542.0,86.3,3.6,10.1
+Carrier,414603690.0,6574950.0,116506720.0,77.1,1.2,21.7
+Outpatient,209292350.0,8006730.0,64492100.0,74.3,2.8,22.9

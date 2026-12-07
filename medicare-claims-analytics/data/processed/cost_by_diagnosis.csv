@@ -1,0 +1,21 @@
+dx_category,claims,medicare_paid,avg_paid_per_claim,pct_of_spend
+Circulatory (Heart & Vessels),884840,249890360.0,282.41,19.8
+Supplementary / Preventive (V codes),763394,122559240.0,160.55,9.7
+Musculoskeletal,682408,121920930.0,178.66,9.7
+Respiratory,314698,102219810.0,324.82,8.1
+Injury & Poisoning,203542,96453290.0,473.87,7.6
+Neoplasms (Cancer),308813,95771890.0,310.13,7.6
+Symptoms & Ill-defined Conditions,606333,83162550.0,137.16,6.6
+Digestive,186526,82159310.0,440.47,6.5
+Nervous System & Sense Organs,434635,71821100.0,165.24,5.7
+Genitourinary (incl. Kidney),252820,62002370.0,245.24,4.9
+Infectious & Parasitic,120216,53546830.0,445.42,4.2
+Endocrine & Metabolic (incl. Diabetes),369240,42624940.0,115.44,3.4
+Mental Disorders,165060,33771260.0,204.6,2.7
+Skin,155146,22564520.0,145.44,1.8
+Blood Disorders,128566,17852270.0,138.86,1.4
+Congenital,7260,2045290.0,281.72,0.2
+Unknown,1159,903180.0,779.28,0.1
+Pregnancy & Childbirth,1819,461260.0,253.58,0.0
+External Causes of Injury,703,102150.0,145.31,0.0
+Perinatal,399,45970.0,115.21,0.0
