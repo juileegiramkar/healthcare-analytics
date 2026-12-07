@@ -6,3 +6,4 @@ __pycache__/
 # Large regenerable exports (>50 MB); rebuild with the scripts
 cfpb-complaint-analysis/data/processed/tableau_complaints.csv
 medicare-claims-analytics/data/processed/pbi_claims_summary.csv
+~*.twbr
