@@ -6,6 +6,16 @@ An analysis of **5.59 million synthetic Medicare claims** (CMS DE-SynPUF, 2008â€
 
 > Data note: DE-SynPUF is CMS's *synthetic* public-use file. It keeps the structure and realistic distributions of real Medicare claims but contains no real patients. 2010 claims are incomplete in the source, so year-over-year comparisons use 2008â€“2009.
 
+## Power BI dashboard
+
+`dashboard/Medicare_Claims_Analytics.pbix` has two pages:
+
+**Cost Overview**: KPIs, spend by diagnosis, care setting, state, and monthly trend
+![Cost Overview](outputs/dashboard_cost_overview.jpg)
+
+**Cost Drivers**: chronic-condition cost curve, readmission cost, payer mix, hospital billing outliers
+![Cost Drivers](outputs/dashboard_cost_drivers.jpg)
+
 ## Headline numbers
 
 | Metric | Value |
